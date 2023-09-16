@@ -52,8 +52,11 @@ Make sure you can plug in your GBA SP charger within range of your GBA and Wii. 
 You can verify the contents by checking the following hashes:
 
 CRC32: `c73a542d`
+
 MD5: `debc9fe16e17442dfc7974e656fe4e5f`
+
 SHA1: `bc8adb32dc86ab940f6c51590cc1041eaa88d768`
+
 SHA256: `7c3eb2b25de36982bc925155a6b63a26f28020d25c2bf57de7eca82fa2c1ad23`
 
 File size should be 1365804 bytes.
