@@ -25,7 +25,7 @@ Make sure your Wii is set up for running homebrew. The most common method (and t
 
 Make sure you're using a GBA SP for this process. This model specifically must be used because the Campho Advance's shape blocks the Link Cable port on regular GBAs.
 
-Make sure you can plug in your GBA SP charger within range of your GBA and Wii. The Campho Advance requires constant power to read data properly, so please see that your have enough physical space and power outlets to complete the dumping process.
+Make sure you can plug in your GBA SP charger within range of your GBA and Wii. The Campho Advance requires constant power to read data properly, so please see that you have enough physical space and power outlets to complete the dumping process.
 
 ## Dumping Process
 
