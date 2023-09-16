@@ -21,7 +21,7 @@ You can build GoombaSend yourself, in which case, you'll need to put the `campho
 
 ## Preparation
 
-Make sure your Wii is set up for running homebrew. The most common method (and the one recommended by this tutorial) is running the Wii Homebrew Channel after hacking it. Make sure the SD card loaded with GoombaSend and Ninja are ready to go.
+Make sure your Wii is set up for running homebrew. The most common method (and the one recommended by this tutorial) is running the Wii Homebrew Channel after hacking it. Make sure the SD card loaded with GoombaSend and Ninja is ready to go.
 
 Make sure you're using a GBA SP for this process. This model specifically must be used because the Campho Advance's shape blocks the Link Cable port on regular GBAs.
 
@@ -47,9 +47,11 @@ Make sure you can plug in your GBA SP charger within range of your GBA and Wii. 
 
 9. Once the dump is finished, press the HOME button on the Wii Remote to exit NINJA.
 
-10. Power off the GBA, the power off the Wii. Extract the SD card and look for the file `joy_dump.bin` wherever you put the NINJA .DOL file. This should contain the full dump of the Campho Advance's ROM.
+10. Power off the GBA, then power off the Wii. Extract the SD card and look for the file `joy_dump.bin` wherever you put the NINJA .DOL file. This should contain the dump of the Campho Advance's ROM.
 
 You can verify the contents by checking the following hashes:
+
+## Verification
 
 CRC32: `c73a542d`
 
